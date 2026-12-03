@@ -9,6 +9,7 @@ jobs:
       - restore_cache:
           keys:
             - npm-{{ checksum "package-lock.json" }}
+            - npm-
       - run:
           name: Install dependencies
           command: npm ci
