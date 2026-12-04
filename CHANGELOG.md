@@ -1,3 +1,9 @@
+## [2.4.2](https://github.com/ashcoft/DomainCheck/compare/v2.4.1...v2.4.2) (2026-12-04)
+
+### Bug Fixes
+
+* **deps:** fix pnpm audit vulnerabilities and enable Dependabot ([38333bd](https://github.com/ashcoft/DomainCheck/commit/38333bdec464ab69a8ded9f059cabdb170823e83))
+
 ## [2.4.1](https://github.com/ashcoft/DomainCheck/compare/v2.4.0...v2.4.1) (2026-10-17)
 
 ### Bug Fixes
