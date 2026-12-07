@@ -16,6 +16,13 @@ updates:
           - "*"
     labels:
       - "dependencies"
+    ignore:
+      # typescript-eslint 8.74.0 peers on typescript ">=4.8.4 <6.1.0", so a
+      # TypeScript 7 bump fails `npm install` with ERESOLVE (see #19).
+      - dependency-name: "typescript"
+        versions: [">=6.1"]
     commit-message:
-      prefix: "chore(deps):"
+      # `include: "scope"` already appends (deps) / (deps-dev); a prefix that
+      # carries a scope of its own produced "chore(deps):(deps-dev): ..." titles.
+      prefix: "chore"
       include: "scope"
