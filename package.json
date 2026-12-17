@@ -1,34 +1,37 @@
 {
-	"name": "udomainflag",
-	"version": "2.4.2",
-	"private": true,
-	"type": "module",
-	"description": "Domain flag extension showing country flags and HTTP protocol indicators",
-	"author": "Thomas Bella",
-	"license": "MPL-2.0",
-	"scripts": {
-		"test": "node --test",
-		"lint": "eslint script/",
-		"lint:fix": "eslint --fix script/",
-		"build": "mkdir -p dist && tar -cvzf dist/udomainflag.tar.gz platform/chromium",
-		"release": "semantic-release"
-	},
-	"devDependencies": {
-		"@eslint/js": "^10.0.1",
-		"@semantic-release/changelog": "^7.0.0",
-		"@semantic-release/commit-analyzer": "^13.0.0",
-		"@semantic-release/exec": "^7.1.0",
-		"@semantic-release/git": "^11.0.1",
-		"@semantic-release/github": "^12.0.10",
-		"@semantic-release/release-notes-generator": "^14.1.1",
-		"conventional-changelog-conventionalcommits": "^10.4.1",
-		"eslint": "^10.16.0",
-		"globals": "^17.14.0",
-		"semantic-release": "^26.0.2",
-		"typescript": "^6.0.3",
-		"typescript-eslint": "^8.75.0"
-	},
-	"engines": {
-		"node": "^22.22.2 || >=24.15.0"
-	}
+  "name": "udomainflag",
+  "version": "2.4.2",
+  "private": true,
+  "type": "module",
+  "description": "Domain flag extension showing country flags and HTTP protocol indicators",
+  "author": "Thomas Bella",
+  "license": "MPL-2.0",
+  "scripts": {
+    "test": "node --test",
+    "lint": "eslint script/",
+    "lint:fix": "eslint --fix script/",
+    "build": "mkdir -p dist && tar -cvzf dist/udomainflag.tar.gz platform/chromium",
+    "release": "semantic-release"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@semantic-release/changelog": "^7.0.0",
+    "@semantic-release/commit-analyzer": "^13.0.0",
+    "@semantic-release/exec": "^7.1.0",
+    "@semantic-release/git": "^11.0.1",
+    "@semantic-release/github": "^12.0.10",
+    "@semantic-release/release-notes-generator": "^14.1.1",
+    "conventional-changelog-conventionalcommits": "^10.4.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.14.0",
+    "semantic-release": "^26.0.2",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0"
+  },
+  "engines": {
+    "node": "^22.22.2 || >=24.15.0"
+  },
+  "overrides": {
+    "semver": "7.8.6"
+  }
 }
